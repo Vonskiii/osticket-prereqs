@@ -1,5 +1,5 @@
+
 <p align="center">
-<img src="https://i.imgur.com/Clzj7Xs.png" alt="osTicket logo"/>
 </p>
 
 <h1>osTicket - Prerequisites and Installation</h1>
@@ -60,7 +60,7 @@ This tutorial outlines the prerequisites and installation of the open-source hel
 <br />
 
 <p>
-<img <img width="449" height="558" alt="login for rdp" src="https://github.com/user-attachments/assets/287916b9-f9c2-4c77-99a6-99e7d912ca61"/>
+<img <img width="449" height="558" alt="login for rdp" src="https://github.com/user-attachments/assets/c839501d-9d64-40bc-93c7-f2a67f83fd70"/>
 />
 </p>
 <p>
